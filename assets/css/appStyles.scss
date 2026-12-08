@@ -1,0 +1,53 @@
+// Importing only the essential design system styles for the boilerplate.
+// This file is intentionally stripped back to the bare minimum.
+// For custom styles, journey teams should extend as needed.
+@import 'hmrc-gds-react-components/styles.css';
+@import 'accessible-autocomplete/src/autocomplete.css';
+
+
+
+// Journey teams should add their own styles in separate files or extend this file as needed.
+.govuk-font-global {
+  font-family: 'GDS Transport', arial, sans-serif;
+}
+
+.loader-container {
+  background-color: rgba(255, 255, 255, 0.5);
+  z-index: 9999;
+  padding: 50px;
+
+  h1 {
+    text-align: center;
+  }
+}
+
+.loading-spinner {
+  display: block;
+  margin: 0 auto;
+  border: 6px solid #dee0e2;
+  border-radius: 50%;
+  border-top-color: #1d70b8;
+  width: 40px;
+  height: 40px;
+  -webkit-animation: spin 2s linear infinite;
+  animation: spin 2s linear infinite;
+}
+
+.spinner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.u-hideCaptionLabel .govuk-form-group {
+  display: none;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
