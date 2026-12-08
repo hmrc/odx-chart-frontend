@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Signout Snapshot matches snapshot 1`] = `
+<DocumentFragment>
+  <div>
+    <div>
+      <div
+        data-testid="signout-component"
+      >
+        <h1>
+          FOR_YOUR_SECURITY_WE_SIGNED_YOU_OUT
+        </h1>
+        <button
+          data-testid="signin-button"
+          type="button"
+        >
+          SIGN_IN
+        </button>
+      </div>
+    </div>
+  </div>
+</DocumentFragment>
+`;

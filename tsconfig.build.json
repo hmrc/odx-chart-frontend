@@ -1,0 +1,19 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "./src/**/*.{ts,tsx,js,jsx}",
+    "./tests/mocks/**/*.ts",
+    "./sdk-local-component-map.js",
+    "./node_modules/i18next-http-backend/cjs/index.js",
+    "./node_modules/react-i18next/dist/commonjs/index.js"
+  ],
+  "exclude": ["./src/**/*.stories.{ts,tsx,js,jsx}", "node_modules"],
+  "compilerOptions": {
+    "noEmit": false,
+    "composite": true,
+    "outDir": "./lib",
+    "skipLibCheck": true
+  },
+
+  "files": ["./sdk-local-component-map.js"]
+}
